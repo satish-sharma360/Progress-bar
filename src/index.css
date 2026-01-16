@@ -1,0 +1,22 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  text-align: center;
+  margin: 24px;
+}
+.outer{
+  border: 1px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+.inner{
+  /* width: 50%; */
+  background-color: green;
+  padding: 2px;
+  transition: all 0.4s ease-in-out;
+  text-align: right;
+}
